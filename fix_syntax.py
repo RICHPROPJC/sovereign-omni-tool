@@ -1,7 +1,7 @@
 import os
 import re
 
-base_dir = "/home/c/.gemini/antigravity/scratch/forge_v2/"
+base_dir = "./scratch/forge_v2/"
 
 def patch(file_path, old_text, new_text):
     if not os.path.exists(file_path): return

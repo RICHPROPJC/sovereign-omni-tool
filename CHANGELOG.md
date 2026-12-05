@@ -61,4 +61,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Improved `sov <unknown>` error message: directs users to `sov list`.
 
 ### Removed
-- Hardcoded paths (`/home/c/...`) from `src/main.rs` and `sov_mcp.py`.
+- Hardcoded personal home paths from `src/main.rs` and `sov_mcp.py`.

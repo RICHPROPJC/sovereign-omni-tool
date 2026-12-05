@@ -13,7 +13,7 @@
 
 If you discover a security issue in Sovereign Omni-Tool, please report it
 responsibly by opening a
-[GitHub Security Advisory](https://github.com/jimmychau1997/sovereign-omni-tool/security/advisories/new)
+[GitHub Security Advisory](https://github.com/RICHPROPJC/sovereign-omni-tool/security/advisories/new)
 (private, only visible to maintainers).
 
 Include as much of the following as possible:

@@ -26,7 +26,7 @@ Tools are discovered from:\n\
   4. <binary-dir>/../share/sov/tools/\n\
   5. ~/.local/share/sov/tools/  (Unix) / %APPDATA%\\sov\\tools\\  (Windows)\n\
 \n\
-See https://github.com/jimmychau1997/sovereign-omni-tool for documentation."
+See https://github.com/RICHPROPJC/sovereign-omni-tool for documentation."
 )]
 struct Cli {
     #[command(subcommand)]

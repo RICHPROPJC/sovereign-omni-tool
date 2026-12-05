@@ -40,7 +40,7 @@ By participating, you agree to abide by its terms.
 ### Clone and build
 
 ```bash
-git clone https://github.com/jimmychau1997/sovereign-omni-tool.git
+git clone https://github.com/RICHPROPJC/sovereign-omni-tool.git
 cd sovereign-omni-tool
 cargo build
 ```
