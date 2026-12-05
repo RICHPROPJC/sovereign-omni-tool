@@ -11,22 +11,21 @@ use std::process::Command;
 
 #[derive(Parser, Debug)]
 #[command(name = "sov")]
-#[command(author = "Sovereign Forge")]
+#[command(author = "RICHPROPJC")]
 #[command(version = env!("CARGO_PKG_VERSION"))]
 #[command(
-    about = "Sovereign Omni-Tool — the ultimate developer Swiss Army Knife",
+    about = "Sovereign Omni-Tool — discover and run Python tool scripts",
     long_about = "\
-Sovereign Omni-Tool (sov) is a unified developer toolkit that combines the\n\
-execution speed of Rust with the extensive ecosystem of Python.\n\
+sov finds Python tool scripts and runs them. Optional MCP over STDIO.\n\
 \n\
 Tools are discovered from:\n\
-  1. $SOV_TOOLS_PATH (colon-separated list of directories)\n\
+  1. $SOV_TOOLS_PATH (OS path-separator-delimited list of directories)\n\
   2. <binary-dir>/tools/\n\
   3. <binary-dir>/../tools/\n\
   4. <binary-dir>/../share/sov/tools/\n\
   5. ~/.local/share/sov/tools/  (Unix) / %APPDATA%\\sov\\tools\\  (Windows)\n\
 \n\
-See https://github.com/jimmychau1997/sovereign-omni-tool for documentation."
+See https://github.com/RICHPROPJC/sovereign-omni-tool for documentation."
 )]
 struct Cli {
     #[command(subcommand)]
@@ -71,22 +70,19 @@ async fn main() -> Result<()> {
             if *json {
                 println!("{}", serde_json::to_string_pretty(&tools).unwrap());
             } else {
-                println!(
-                    "🔍 Sovereign Omni-Tool — {} tool(s) available:\n",
-                    tools.len()
-                );
+                println!("sov — {} tool(s) available:\n", tools.len());
                 if tools.is_empty() {
-                    eprintln!("  ⚠  No tools found.");
+                    eprintln!("  No tools found.");
                     eprintln!("  Place Python tool scripts in one of these directories:\n");
                     for dir in get_tool_dirs() {
-                        eprintln!("    • {}", dir.display());
+                        eprintln!("    - {}", dir.display());
                     }
                     eprintln!("\n  Or set the SOV_TOOLS_PATH environment variable.");
                 } else {
                     for tool in &tools {
-                        println!("  • {tool}");
+                        println!("  - {tool}");
                     }
-                    println!("\n  ✨ Total: {} tool(s)", tools.len());
+                    println!("\n  Total: {} tool(s)", tools.len());
                 }
             }
         }

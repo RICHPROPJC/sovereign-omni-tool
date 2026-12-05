@@ -1,13 +1,12 @@
 """
-Sovereign Omni-Tool — FastMCP server wrapper.
+FastMCP wrapper for the sov CLI.
 
-This module exposes all sov tools as MCP tool endpoints so that any
-MCP-compatible LLM client (e.g. Claude Desktop, OpenClaw) can invoke them.
+Exposes category helpers that call `sov <tool> …`. Tools must exist on disk
+(via tools/ or SOV_TOOLS_PATH); arsenal_dump.json only supplies descriptions.
 
-Configuration (environment variables):
-  SOV_BIN        — path to the `sov` binary   (default: `sov` on $PATH, then
-                   the release/debug build next to this file)
-  SOV_DUMP_PATH  — path to arsenal_dump.json  (default: next to this file)
+Environment variables:
+  SOV_BIN        — path to the `sov` binary (default: $PATH, then local builds)
+  SOV_DUMP_PATH  — path to arsenal_dump.json (default: next to this file)
 """
 
 from __future__ import annotations
@@ -92,7 +91,7 @@ DATA_TOOLS = [t for t in arsenal if t not in SYS_TOOLS + SEC_TOOLS + DEV_TOOLS]
 
 # ── MCP server ────────────────────────────────────────────────────────────────
 
-mcp = FastMCP("Sovereign Omni-Tool Arsenal")
+mcp = FastMCP("sovereign-omni-tool")
 
 
 def _run_sov(tool_name: str, arguments: str) -> str:
