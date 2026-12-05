@@ -1,7 +1,7 @@
 # Tool Scripts Directory
 
-This directory is the default location where `sov` looks for Python tool
-scripts when the `SOV_TOOLS_PATH` environment variable is not set.
+Default location for Python tool scripts. This repo ships the dispatcher; add
+your own `*.py` tools here (or set `SOV_TOOLS_PATH`).
 
 ## Naming Convention
 

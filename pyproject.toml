@@ -5,13 +5,13 @@ build-backend = "hatchling.build"
 [project]
 name = "sovereign-omni-tool-mcp"
 version = "1.0.0"
-description = "FastMCP server wrapper for the Sovereign Omni-Tool (`sov`) CLI"
+description = "FastMCP wrapper that invokes the sov CLI for discovered Python tools"
 readme = "README.md"
 license = { file = "LICENSE" }
 requires-python = ">=3.10"
-keywords = ["mcp", "cli", "devtools", "llm", "sovereign"]
+keywords = ["mcp", "cli", "devtools", "llm"]
 classifiers = [
-  "Development Status :: 5 - Production/Stable",
+  "Development Status :: 3 - Alpha",
   "Environment :: Console",
   "Intended Audience :: Developers",
   "License :: OSI Approved :: MIT License",
@@ -19,7 +19,6 @@ classifiers = [
   "Programming Language :: Python :: 3.10",
   "Programming Language :: Python :: 3.11",
   "Programming Language :: Python :: 3.12",
-  "Topic :: Software Development :: Libraries :: Application Frameworks",
   "Topic :: Utilities",
 ]
 dependencies = [
@@ -27,10 +26,10 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/jimmychau1997/sovereign-omni-tool"
-Repository = "https://github.com/jimmychau1997/sovereign-omni-tool"
-"Bug Tracker" = "https://github.com/jimmychau1997/sovereign-omni-tool/issues"
-Changelog = "https://github.com/jimmychau1997/sovereign-omni-tool/blob/master/CHANGELOG.md"
+Homepage = "https://github.com/RICHPROPJC/sovereign-omni-tool"
+Repository = "https://github.com/RICHPROPJC/sovereign-omni-tool"
+"Bug Tracker" = "https://github.com/RICHPROPJC/sovereign-omni-tool/issues"
+Changelog = "https://github.com/RICHPROPJC/sovereign-omni-tool/blob/master/CHANGELOG.md"
 
 [project.scripts]
 sov-mcp = "sov_mcp:main"

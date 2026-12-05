@@ -2,12 +2,11 @@
 name = "sov"
 version = "1.0.0"
 edition = "2024"
-description = "Sovereign Omni-Tool — a unified developer Swiss Army Knife spanning 114+ utilities"
+description = "CLI dispatcher that discovers and runs Python tool scripts, with optional MCP support"
 license = "MIT"
-repository = "https://github.com/jimmychau1997/sovereign-omni-tool"
-homepage = "https://github.com/jimmychau1997/sovereign-omni-tool"
-documentation = "https://github.com/jimmychau1997/sovereign-omni-tool#readme"
-keywords = ["cli", "devtools", "mcp", "automation", "toolkit"]
+repository = "https://github.com/RICHPROPJC/sovereign-omni-tool"
+documentation = "https://github.com/RICHPROPJC/sovereign-omni-tool#readme"
+keywords = ["cli", "devtools", "mcp", "automation"]
 categories = ["command-line-utilities", "development-tools"]
 readme = "README.md"
 
